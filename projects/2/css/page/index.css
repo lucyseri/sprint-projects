@@ -1,0 +1,8 @@
+@import url('../common/reset.css');
+@import url('../common/header.css');
+@import url('../common/slide-menu.css');
+@import url('../container/index-container.css');
+#wrap.menu-collapse section.summary-sec .con-wrap figure.average-length .chart-con .inner{
+  width: 100%;
+  max-width: 584px;
+}

@@ -1,0 +1,165 @@
+/* side menu */
+aside{
+  background-color: var(--back02-color);
+  height: inherit;
+}
+aside .inner{
+  padding: 24px 16px;
+  height: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* side menu logo and nav */
+aside .nav-wrap .logo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 48px;
+  padding: 0 8px;
+}
+aside .nav-wrap .logo h1{
+  flex: 0 0 88px;
+}
+aside .nav-wrap .logo h1 a{
+  width: 100%;
+  height: auto;
+}
+aside .nav-wrap .logo h1 a img{
+  display: block;
+  width: 100%;
+  height: auto;
+}
+aside .nav-wrap .logo button{
+  flex: 0 0 24px;
+  height: 24px;
+  background: url('../../img/icon/24x24.svg') no-repeat left top / 100%;
+}
+aside .nav-wrap .logo button.collapse{
+  background: url('../../img/icon/24x24.svg') no-repeat left -24px / 100%;
+}
+aside .nav-wrap nav ul.depth1>li{
+  cursor: pointer;
+}
+aside .nav-wrap nav ul.depth1>li>a{
+  padding: 12px 16px;
+  border-radius: 4px;
+}
+aside .nav-wrap nav ul.depth1>li>.depth1-wrap{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 10px 12px 12px;
+  border-radius: 4px;
+}
+aside .nav-wrap nav ul.depth1>li.active>.depth1-wrap{
+  background-color: var(--primary40-color);
+}
+aside .nav-wrap nav ul.depth1>li:hover>.depth1-wrap{
+  background-color: #F7FAFC29;
+}
+aside .nav-wrap nav ul.depth1>li>.depth1-wrap a{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+aside .nav-wrap nav ul.depth1>li>.depth1-wrap a span{
+  display: block;
+}
+aside .nav-wrap nav ul.depth1>li>.depth1-wrap a span.depth1-icon{
+  width: 16px;
+  height: 16px;
+  background-image: url('../../img/icon/16x16.svg');
+  background-repeat: no-repeat;
+  background-size: auto;
+}
+aside .nav-wrap nav ul.depth1>li:nth-child(1)> .depth1-wrap a span.depth1-icon{
+  background-position: -16px 0;
+}
+aside .nav-wrap nav ul.depth1>li:nth-child(2)> .depth1-wrap a span.depth1-icon{
+  background-position: 0 0;
+}
+aside .nav-wrap nav ul.depth1>li:nth-child(3)> .depth1-wrap a span.depth1-icon{
+  background-position: -32px 0;
+}
+aside .nav-wrap nav ul.depth1>li:nth-child(4)> .depth1-wrap a span.depth1-icon{
+  background-position: -48px 0;
+}
+aside .nav-wrap nav ul.depth1>li>.depth1-wrap a span.dpeth1-txt{
+  color: var(--txt00-color);
+  font-size: 16px;
+  font-weight: 500;
+}
+aside .nav-wrap nav ul.depth1>li>.depth1-wrap button.drop-down{
+  flex: 0 0 16px;
+  height: 16px;
+  background-image: url('../../img/icon/16x16.svg');
+  background-position: -16px -16px;
+  background-size: auto;
+  background-repeat: no-repeat;
+}
+aside .nav-wrap nav ul.depth1>li.down>.depth1-wrap button.drop-down{
+  background-position: -32px -16px;
+}
+aside .nav-wrap nav ul.depth1>li>ul.depth2{
+  padding-top: 8px;
+  display: none;
+}
+aside .nav-wrap nav ul.depth1>li>ul.depth2>li>a{
+  padding: 0 16px 16px;
+  font-size: 14px;
+  color: var(--txt00-color);
+}
+aside .nav-wrap nav ul.depth1>li>ul.depth2>li:hover>a{
+  font-weight: 500;
+}
+/* side menu profile */
+aside .profile{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+aside .profile .profile-img{
+  flex: 0 0 48px;
+}
+aside .profile .profile-img img{
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+aside .profile .profile-txt{
+  flex: 0 1 calc(100% - 48px);
+}
+aside .profile .profile-txt p.name{
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--txt00-color);
+  letter-spacing: 0.8px;
+}
+aside .profile .profile-txt p.email{
+  font-size: 12px;
+  color: var(--txt00-color);
+  font-weight: 400;
+  letter-spacing: 0.6px;
+}
+/* collapsed side menu */
+#wrap.menu-collapse aside .nav-wrap .logo{
+  justify-content: center !important;
+}
+#wrap.menu-collapse aside .nav-wrap .logo h1{
+  display: none;
+}
+#wrap.menu-collapse aside .nav-wrap nav ul.depth1>li>.depth1-wrap{
+  justify-content: center !important;
+  padding: 12px !important;
+}
+#wrap.menu-collapse aside .nav-wrap nav ul.depth1>li>.depth1-wrap button.drop-down{
+  display: none;
+}
+#wrap.menu-collapse aside .nav-wrap nav ul.depth1>li>.depth1-wrap a span.dpeth1-txt{
+  display: none;
+}
+#wrap.menu-collapse aside .profile .profile-txt{
+  display: none;
+}

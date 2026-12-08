@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edu Lab 관리자 페이지</title>
+  <!-- style -->
+  <link rel="stylesheet" href="css/page/index.css">
+  <!-- js -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/js_index.js" defer></script>
+  <!-- plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div id="wrap">
+    <div id="aside-include"></div>
+    <div id="contents-layout">
+      <div id="header-include"></div>
+      <main>
+        <section class="summary-sec">
+          <div class="inner">
+            <h2>현황요약<a href="#" class="goto-btn"><span class="ir_pm">더보기</span></a></h2>
+            <div class="con-wrap">
+              <dl class="lecture-count">
+                <dt>총 강의 수</dt>
+                <dd>
+                  <span class="number">324</span>
+                  <span class="change-arrow"><span class="ir_pm"></span></span>
+                  <span class="change-num">12.5%</span>
+                </dd>
+              </dl>
+              <dl class="student-count">
+                <dt>총 수강생 수</dt>
+                <dd>
+                  <span class="number"></span>
+                  <span class="change-arrow"><span class="ir_pm"></span></span>
+                  <span class="change-num"></span>
+                </dd>
+              </dl>
+              <dl class="freshman-count">
+                <dt><span class="current-month"></span>월 신규 수강생 수</dt>
+                <dd>
+                  <span class="number"></span>
+                  <span class="change-arrow"><span class="ir_pm"></span></span>
+                  <span class="change-num"></span>
+                </dd>
+              </dl>
+              <dl class="finished-rate">
+                <dt><span class="current-month">10</span>월 완강 비율</dt>
+                <dd>
+                  <span class="number"></span>
+                  <span class="change-arrow"><span class="ir_pm"></span></span>
+                  <span class="change-num"></span>
+                </dd>
+              </dl>
+              <figure class="average-length">
+                <figcaption>최근 7일 평균 수강 시간(분)</figcaption>
+                <div class="chart-con">
+                  <div class="inner"><canvas id="averageTimeChart"></canvas></div>
+                </div>
+              </figure>
+              <figure class="lecture-category">
+                <figcaption>강의 카테고리별 개설 현황(%)</figcaption>
+                <div class="chart-con">
+                  <div class="inner"><canvas id="categoryChart"></canvas></div>
+                  <div class="legend">
+                    <ul>
+                      <li>
+                        <strong>
+                          <span class="dot" style="background-color: #fff;"></span>
+                          IT・프로그래밍
+                        </strong>
+                        <span class="num"></span>
+                      </li>
+                      <li>디자인<span></span></li>
+                      <li>비지니스<span></span></li>
+                      <li>자격증<span></span></li>
+                      <li>취미<span></span></li>
+                      <li>기타<span></span></li>
+                    </ul>
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </div>
+        </section>
+        <section class="recent-class-sec">
+          <div class="inner">
+            <h2>최근 등록 강의<a href="#" class="goto-btn"><span class="ir_pm">더보기</span></a></h2>
+            <div class="con-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>강의명</th>
+                    <th>강사</th>
+                    <th>카테고리</th>
+                    <th>수강생 수</th>
+                    <th>등록일</th>
+                    <th>상태</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><a href="#"></a></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><img src="img/state/soon.svg" alt="오픈예정"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

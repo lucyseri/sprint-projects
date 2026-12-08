@@ -1,0 +1,246 @@
+/* main common */
+main{
+  padding: 52px 32px;
+  background-color: var(--back01-color);
+}
+main section{
+  margin-bottom: 52px;
+}
+main section .inner h2{
+  margin-bottom: 16px;
+}
+main section .inner h2 a.goto-btn{
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background: url('../../img/icon/24x24.svg') left bottom / 100%;
+  vertical-align: text-top;
+  margin-left: 4px;
+}
+/* summary section */
+section.summary-sec .con-wrap{
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+section.summary-sec .con-wrap dl{
+  flex: 0 1 calc((100% - 16px * 3) / 4);
+  padding: 24px;
+  border-radius: 8px;
+  background-color: var(--back00-color);
+}
+section.summary-sec .con-wrap dl dt{
+  font-family: var(--title-font);
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+section.summary-sec .con-wrap dl dt span{
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+section.summary-sec .con-wrap dl dd{
+  display: flex;
+  align-items: center;
+}
+section.summary-sec .con-wrap dl dd span.number{
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: bold;
+  font-family: var(--title-font);
+  letter-spacing: 1px;
+  text-decoration-line: underline;
+  text-decoration-color: var(--primary24-color);
+  text-decoration-thickness: 10px;
+  text-decoration-skip-ink: none;
+  text-underline-offset: -4px;
+}
+section.summary-sec .con-wrap dl dd span.change-arrow{
+  margin: 0 2px 0 8px;
+  flex: 0 0 10px;
+  height: 10px;
+  background-image: url('../../img/icon/10x10.svg');
+  background-repeat: no-repeat;
+  background-size: 200%;
+}
+section.summary-sec .con-wrap dl dd.up span.change-arrow{
+  background-position: left top;
+}
+section.summary-sec .con-wrap dl dd.down span.change-arrow{
+  background-position: right top;
+}
+section.summary-sec .con-wrap dl dd span.change-num{
+  font-size: 10px;
+  font-family: var(--body-font);
+  font-weight: 400;
+}
+section.summary-sec .con-wrap dl dd.up span.change-num{
+  color: var(--success-color);
+}
+section.summary-sec .con-wrap dl dd.down span.change-num{
+  color: var(--error-color);
+}
+section.summary-sec .con-wrap figure{
+  flex: 0 1 calc((100% - 16px) / 2);
+  padding: 24px;
+  border-radius: 8px;
+  background-color: var(--back00-color);
+}
+section.summary-sec .con-wrap figure figcaption{
+  font-family: var(--title-font);
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+/* average lenght */
+section.summary-sec .con-wrap figure.average-length .chart-con{
+  width: 100%;
+  overflow: hidden;
+}
+section.summary-sec .con-wrap figure.average-length .chart-con .inner{
+  max-width: 540px;
+  width: 100%;
+  height: 203px;
+}
+
+/* category */
+section.summary-sec .con-wrap figure.lecture-category .chart-con{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .inner{
+  flex: 0 0 203px;
+  width: 203px;
+  height: 203px;
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .legend{
+  flex: 0 1 218px;
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .legend ul li{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .legend ul li:not(:last-child){
+  margin-bottom: 16px;
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .legend ul li strong{
+  font-size: 14px;
+  color: var(--txt02-color);
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .legend ul li strong span.dot{
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+section.summary-sec .con-wrap figure.lecture-category .chart-con .legend ul li span.num{
+  color: var(--txt03-color);
+  font-size: 14px;
+  font-weight: 500;
+}
+/* recently added class */
+section.recent-class-sec .con-wrap table{
+  display: block;
+  width: 100%;
+}
+section.recent-class-sec .con-wrap table thead{
+  display: block;
+  width: 100%;
+}
+section.recent-class-sec .con-wrap table thead tr{
+  width: 100%;
+  background-color: var(--primary08-color);
+  border-radius: 16px 16px 0 0;
+  overflow: hidden;
+  display: flex;
+}
+section.recent-class-sec .con-wrap table thead tr th{
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 500;
+}
+section.recent-class-sec .con-wrap table thead tr th:nth-child(1){
+  width: 30%;
+}
+section.recent-class-sec .con-wrap table thead tr th:nth-child(2){
+  width: 12.5%;
+}
+section.recent-class-sec .con-wrap table thead tr th:nth-child(3){
+  width: 15%;
+}
+section.recent-class-sec .con-wrap table thead tr th:nth-child(4){
+  width: 12.5%;
+}
+section.recent-class-sec .con-wrap table thead tr th:nth-child(5){
+  width: 15%;
+}
+section.recent-class-sec .con-wrap table thead tr th:nth-child(6){
+  width: 15%;
+}
+section.recent-class-sec .con-wrap table tbody{
+  display: block;
+  width: 100%;
+  background-color: var(--back00-color);
+}
+section.recent-class-sec .con-wrap table tbody tr{
+  display: block;
+  width: 100%;
+  border-bottom: 1px solid var(--border00-color);
+}
+section.recent-class-sec .con-wrap table tbody tr:hover{
+  background-color: var(--primary08-color);
+}
+section.recent-class-sec .con-wrap table tbody tr td{
+  display: inline-block;
+  font-size: 14px;
+  line-height: 25px;
+  color: var(--txt02-color);
+}
+section.recent-class-sec .con-wrap table tbody tr td:nth-child(1){
+  width: 30%;
+  color: var(--txt03-color);
+  padding: 8px 6px 8px 12px;
+}
+section.recent-class-sec .con-wrap table tbody tr td:nth-child(2){
+  text-align: center;
+  width: 12.5%;
+  padding: 8px 6px;
+}
+section.recent-class-sec .con-wrap table tbody tr td:nth-child(3){
+  width: 15%;
+  text-align: center;
+  padding: 8px 6px;
+}
+section.recent-class-sec .con-wrap table tbody tr td:nth-child(4){
+  width: 12.5%;
+  text-align: center;
+  padding: 8px 6px;
+}
+section.recent-class-sec .con-wrap table tbody tr td:nth-child(5){
+  width: 15%;
+  text-align: center;
+  padding: 8px 6px;
+}
+section.recent-class-sec .con-wrap table tbody tr td:nth-child(6){
+  width: 13%;
+  padding: 8px 12px 8px 6px;
+}
+section.recent-class-sec .con-wrap table tbody tr td img{
+  height: 25px;
+}
+section.recent-class-sec .con-wrap table tbody tr td a{
+  font-size: inherit;
+  color: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  height: 25px;
+  word-break: keep-all;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
