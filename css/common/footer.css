@@ -1,0 +1,48 @@
+footer{
+  width: 100%;
+  height: 360px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid var(--txt0-color);
+}
+footer .inner{
+  flex: 0 1 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer .inner p.label{
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--head-font);
+  letter-spacing: 1px;
+}
+footer .inner a.email{
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+  line-height: 20px;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  cursor: pointer;
+}
+footer .inner a.email:hover{
+  color: var(--primary-color);
+}
+footer .inner a.email span.hover-btn{
+  width: 48px;
+  height: 20px;
+  display: none;
+  position: absolute;
+  top: 24px;
+  right: -40px;
+  background: url('../../img/copy-btn.svg') no-repeat left top / auto;
+}
+footer .inner a.email:hover span.hover-btn{
+  display: block;
+}
+footer .inner a.email span.hover-btn.copied{
+  display: block;
+  background: url('../../img/copied-btn.svg') no-repeat left top / auto;
+}
