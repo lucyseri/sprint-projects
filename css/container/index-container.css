@@ -205,6 +205,18 @@ main section#project00 .con-wrap .inner .design-con .guide-li.wirefame-li .data 
   border-radius: 32px;
   border: 1px solid var(--txt2-color);
 }
+main section#project01 .con-wrap .inner .design-con .guide-li.pugin-li .data{
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+main section#project01 .con-wrap .inner .design-con .guide-li.pugin-li .data p{}
+main section#project01 .con-wrap .inner .design-con .guide-li.pugin-li .data span.bar{
+  display: block;
+  width: 1px;
+  height: 10px;
+  background-color: var(--txt2-color);
+}
 main section#project01 .con-wrap .inner .design-con .guide-li.grid-li .data{
   display: flex;
   gap: 120px;
