@@ -6,17 +6,13 @@ header{
   position: fixed;
   top: 0;
 }
-#wrap.menu-collapse header{
-  padding: 16px 40px;
-  width: calc(100% - 80px);
-}
 header .inner{
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 header .inner .search-wrap{
-  flex: 0 1 400px;
+  flex: 0 1 368px;
   align-items: center;
   background-color: var(--back01-color);
   padding: 8px 12px;
@@ -88,4 +84,12 @@ header .inner .goto-menu-wrap button.notice{
 }
 header .inner .goto-menu-wrap button.setting{
   background-position: -20px 0;
+}
+/* menu collapse */
+#wrap.menu-collapse header{
+  padding: 16px 40px;
+  width: calc(100% - 80px);
+}
+#wrap.menu-collapse header .inner .search-wrap{
+  flex: 0 1 416px;
 }
